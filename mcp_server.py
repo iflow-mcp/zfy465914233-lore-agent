@@ -444,8 +444,14 @@ def build_graph() -> str:
     }, ensure_ascii=False, indent=2)
 
 
-if __name__ == "__main__":
+
+def main():
+    """Main entry point for the MCP server."""
     if mcp is None:
         print("Error: fastmcp not installed. Run: pip install fastmcp", file=sys.stderr)
         sys.exit(1)
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
